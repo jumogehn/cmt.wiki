@@ -1,6 +1,6 @@
 본 위키는 [CMake 튜토라이얼](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)을 설명한다.
 
-1장 A Basic Starting Point
+[1장](https://github.com/Jeonghum/cmt/wiki/1%EC%9E%A5) A Basic Starting Point
 
 2장 Adding a Library
 
