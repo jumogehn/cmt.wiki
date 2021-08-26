@@ -1,1 +1,1 @@
-[CMake 전과](https://github.com/Jeonghum/cmt/wiki/CMake전과)
+[CMake 전과](https://github.com/Jeonghum/cmt/wiki/CMake-%EC%A0%84%EA%B3%BC)
