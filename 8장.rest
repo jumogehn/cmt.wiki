@@ -1,7 +1,7 @@
 Step 8: Adding Support for a Testing Dashboard
 ==============================================
 
-Adding support for submitting our test results to a dashboard is simple. We already defined a number of tests for our project in Testing Support. Now we just have to run those tests and submit them to a dashboard. To include support for dashboards we include the CTest module in our top-level CMakeLists.txt.
+Adding support for submitting our test results to a dashboard is simple. We already defined a number of tests for our project in Testing Support. Now we just have to run those tests and submit them to a dashboard. To include support for dashboards we include the CTest module in our top-level ``CMakeLists.txt``.
 
 Replace:
 
@@ -21,9 +21,9 @@ With:
    # enable dashboard scripting
    include(CTest)
 
-The CTest module will automatically call enable_testing(), so we can remove it from our CMake files.
+The CTest module will automatically call ``enable_testing()``, so we can remove it from our CMake files.
 
-We will also need to create a CTestConfig.cmake file in the top-level directory where we can specify the name of the project and where to submit the dashboard.
+We will also need to create a ``CTestConfig.cmake`` file in the top-level directory where we can specify the name of the project and where to submit the dashboard.
 
 *CTestConfig.cmake*
 
@@ -47,6 +47,6 @@ Remember, for multi-config generators (e.g. Visual Studio), the configuration ty
 
    ctest [-VV] -C Debug -D Experimental
 
-Or, from an IDE, build the Experimental target.
+Or, from an IDE, build the ``Experimental`` target.
 
 The ctest executable will build and test the project and submit the results to Kitware's public dashboard: https://my.cdash.org/index.php?project=CMakeTutorial.
