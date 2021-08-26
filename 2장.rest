@@ -110,12 +110,8 @@ Run the cmake executable or the cmake-gui to configure the project and then buil
 
 Now let's update the value of USE_MYMATH. The easiest way is to use the cmake-gui or ccmake if you're in the terminal. Or, alternatively, if you want to change the option from the command-line, try:
 ::
-
    cmake ../Step2 -DUSE_MYMATH=OFF
 
 Rebuild and run the tutorial again.
 
 Which function gives better results, sqrt or mysqrt?
-
-
-
