@@ -146,9 +146,9 @@ Next, update ``MathFunctions/mysqrt.cxx`` to use the ``mathfunctions`` and ``det
 
 We also need to make some changes in ``tutorial.cxx``, so that it no longer uses ``USE_MYMATH``:
 
-# Always include ``MathFunctions.h``
-# Always use ``mathfunctions::sqrt``
-# Don't include ``cmath``
+#. Always include ``MathFunctions.h``
+#. Always use ``mathfunctions::sqrt``
+#. Don't include ``cmath``
 
 Finally, update ``MathFunctions/MathFunctions.h`` to use dll export defines:
 ::
