@@ -1,13 +1,13 @@
 Step 9: Selecting Static or Shared Libraries
 ============================================
 
-In this section we will show how the BUILD_SHARED_LIBS variable can be used to control the default behavior of add_library(), and allow control over how libraries without an explicit type (STATIC, SHARED, MODULE or OBJECT) are built.
+In this section we will show how the BUILD_SHARED_LIBS variable can be used to control the default behavior of add_library(), and allow control over how libraries without an explicit type (``STATIC``, ``SHARED``, ``MODULE`` or ``OBJECT``) are built.
 
-To accomplish this we need to add BUILD_SHARED_LIBS to the top-level CMakeLists.txt. We use the option() command as it allows users to optionally select if the value should be ON or OFF.
+To accomplish this we need to add BUILD_SHARED_LIBS to the top-level ``CMakeLists.txt``. We use the option() command as it allows users to optionally select if the value should be ``ON`` or ``OFF``.
 
-Next we are going to refactor MathFunctions to become a real library that encapsulates using mysqrt or sqrt, instead of requiring the calling code to do this logic. This will also mean that USE_MYMATH will not control building MathFunctions, but instead will control the behavior of this library.
+Next we are going to refactor ``MathFunctions`` to become a real library that encapsulates using ``mysqrt`` or ``sqrt``, instead of requiring the calling code to do this logic. This will also mean that ``USE_MYMATH`` will not control building ``MathFunctions``, but instead will control the behavior of this library.
 
-The first step is to update the starting section of the top-level CMakeLists.txt to look like:
+The first step is to update the starting section of the top-level ``CMakeLists.txt`` to look like:
 
 *CMakeLists.txt*
 
@@ -40,9 +40,9 @@ The first step is to update the starting section of the top-level CMakeLists.txt
    add_executable(Tutorial tutorial.cxx)
    target_link_libraries(Tutorial PUBLIC MathFunctions)
 
-Now that we have made MathFunctions always be used, we will need to update the logic of that library. So, in MathFunctions/CMakeLists.txt we need to create a SqrtLibrary that will conditionally be built and installed when USE_MYMATH is enabled. Now, since this is a tutorial, we are going to explicitly require that SqrtLibrary is built statically.
+Now that we have made ``MathFunctions`` always be used, we will need to update the logic of that library. So, in ``MathFunctions/CMakeLists.txt`` we need to create a SqrtLibrary that will conditionally be built and installed when ``USE_MYMATH`` is enabled. Now, since this is a tutorial, we are going to explicitly require that SqrtLibrary is built statically.
 
-The end result is that MathFunctions/CMakeLists.txt should look like:
+The end result is that ``MathFunctions/CMakeLists.txt`` should look like:
 
 *MathFunctions/CMakeLists.txt*
 
@@ -99,7 +99,7 @@ The end result is that MathFunctions/CMakeLists.txt should look like:
    install(TARGETS ${installable_libs} DESTINATION lib)
    install(FILES MathFunctions.h DESTINATION include)
 
-Next, update MathFunctions/mysqrt.cxx to use the mathfunctions and detail namespaces:
+Next, update ``MathFunctions/mysqrt.cxx`` to use the ``mathfunctions`` and ``detail`` namespaces:
 
 *MathFunctions/mysqrt.cxx*
 
@@ -144,13 +144,13 @@ Next, update MathFunctions/mysqrt.cxx to use the mathfunctions and detail namesp
    }
 
 
-We also need to make some changes in tutorial.cxx, so that it no longer uses USE_MYMATH:
+We also need to make some changes in ``tutorial.cxx``, so that it no longer uses ``USE_MYMATH``:
 
-# Always include MathFunctions.h
-# Always use mathfunctions::sqrt
-# Don't include cmath
+# Always include ``MathFunctions.h``
+# Always use ``mathfunctions::sqrt``
+# Don't include ``cmath``
 
-Finally, update MathFunctions/MathFunctions.h to use dll export defines:
+Finally, update ``MathFunctions/MathFunctions.h`` to use dll export defines:
 ::
 
 *MathFunctions/MathFunctions.h*
@@ -171,7 +171,7 @@ Finally, update MathFunctions/MathFunctions.h to use dll export defines:
       double DECLSPEC sqrt(double x);
    }
 
-At this point, if you build everything, you may notice that linking fails as we are combining a static library without position independent code with a library that has position independent code. The solution to this is to explicitly set the POSITION_INDEPENDENT_CODE target property of SqrtLibrary to be True no matter the build type.
+At this point, if you build everything, you may notice that linking fails as we are combining a static library without position independent code with a library that has position independent code. The solution to this is to explicitly set the POSITION_INDEPENDENT_CODE target property of SqrtLibrary to be ``True`` no matter the build type.
 
 *MathFunctions/CMakeLists.txt*
 
@@ -184,5 +184,5 @@ At this point, if you build everything, you may notice that linking fails as we 
    
    target_link_libraries(MathFunctions PRIVATE SqrtLibrary)
 
-Exercise: We modified MathFunctions.h to use dll export defines. Using CMake documentation can you find a helper module to simplify this?
+Exercise: We modified ``MathFunctions.h`` to use dll export defines. Using CMake documentation can you find a helper module to simplify this?
 
