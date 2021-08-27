@@ -12,7 +12,7 @@ Usage requirements allow for far better control over a library or executable's l
 - `target_link_libraries() <https://cmake.org/cmake/help/latest/command/target_link_libraries.html#command:target_link_libraries>`_
 
 
-Let's refactor our code from Adding a Library to use the modern CMake approach of usage requirements. We first state that anybody linking to ``MathFunctions`` needs to include the current source directory, while ``MathFunctions`` itself doesn't. So this can become an ``INTERFACE`` usage requirement.
+Let's refactor our code from `Adding a Library <https://github.com/Jeonghum/cmt/wiki/2%EC%9E%A5>`_ to use the modern CMake approach of usage requirements. We first state that anybody linking to ``MathFunctions`` needs to include the current source directory, while ``MathFunctions`` itself doesn't. So this can become an ``INTERFACE`` usage requirement.
 
 Remember ``INTERFACE`` means things that consumers require but the producer doesn't. Add the following lines to the end of ``MathFunctions/CMakeLists.txt``:
 
