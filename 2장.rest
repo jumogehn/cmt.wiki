@@ -13,7 +13,7 @@ Add the following one line ``CMakeLists.txt`` file to the ``MathFunctions`` dire
 
    add_library(MathFunctions mysqrt.cxx)
 
-To make use of the new library we will add an add_subdirectory() call in the top-level ``CMakeLists.txt`` file so that the library will get built. We add the new library to the executable, and add ``MathFunctions`` as an include directory so that the ``mysqrt.h`` header file can be found. The last few lines of the top-level ``CMakeLists.txt`` file should now look like:
+To make use of the new library we will add an `add_subdirectory() <https://cmake.org/cmake/help/latest/command/add_subdirectory.html#command:add_subdirectory>`_ call in the top-level ``CMakeLists.txt`` file so that the library will get built. We add the new library to the executable, and add ``MathFunctions`` as an include directory so that the ``mysqrt.h`` header file can be found. The last few lines of the top-level ``CMakeLists.txt`` file should now look like:
 
 *CMakeLists.txt*
 
@@ -46,7 +46,7 @@ Now let us make the ``MathFunctions`` library optional. While for the tutorial t
    # to the source code
    configure_file(TutorialConfig.h.in TutorialConfig.h)
 
-This option will be displayed in the cmake-gui and ccmake with a default value of ``ON`` that can be changed by the user. This setting will be stored in the cache so that the user does not need to set the value each time they run CMake on a build directory.
+This option will be displayed in the `cmake-gui <https://cmake.org/cmake/help/latest/manual/cmake-gui.1.html#manual:cmake-gui(1)>`_ and `ccmake <https://cmake.org/cmake/help/latest/manual/ccmake.1.html#manual:ccmake(1)>`_ with a default value of ``ON`` that can be changed by the user. This setting will be stored in the cache so that the user does not need to set the value each time they run CMake on a build directory.
 
 The next change is to make building and linking the ``MathFunctions`` library conditional. To do this we change the end of the top-level ``CMakeLists.txt`` file to look like the following:
 
@@ -106,9 +106,9 @@ Since the source code now requires ``USE_MYMATH`` we can add it to ``TutorialCon
 
 Exercise: Why is it important that we configure ``TutorialConfig.h.in`` after the option for ``USE_MYMATH``? What would happen if we inverted the two?
 
-Run the cmake executable or the cmake-gui to configure the project and then build it with your chosen build tool. Then run the built Tutorial executable.
+Run the `cmake <https://cmake.org/cmake/help/latest/manual/cmake.1.html#manual:cmake(1)>`_ executable or the `cmake-gui <https://cmake.org/cmake/help/latest/manual/cmake-gui.1.html#manual:cmake-gui(1)>`_ to configure the project and then build it with your chosen build tool. Then run the built Tutorial executable.
 
-Now let's update the value of ``USE_MYMATH``. The easiest way is to use the cmake-gui or ccmake if you're in the terminal. Or, alternatively, if you want to change the option from the command-line, try:
+Now let's update the value of ``USE_MYMATH``. The easiest way is to use the `cmake-gui <https://cmake.org/cmake/help/latest/manual/cmake-gui.1.html#manual:cmake-gui(1)>`_ or `ccmake <https://cmake.org/cmake/help/latest/manual/ccmake.1.html#manual:ccmake(1)>`_ if you're in the terminal. Or, alternatively, if you want to change the option from the command-line, try:
 ::
    cmake ../Step2 -DUSE_MYMATH=OFF
 
