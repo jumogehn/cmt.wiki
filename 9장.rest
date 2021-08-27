@@ -1,9 +1,9 @@
 Step 9: Selecting Static or Shared Libraries
 ============================================
 
-In this section we will show how the BUILD_SHARED_LIBS variable can be used to control the default behavior of add_library(), and allow control over how libraries without an explicit type (``STATIC``, ``SHARED``, ``MODULE`` or ``OBJECT``) are built.
+In this section we will show how the `BUILD_SHARED_LIBS <https://cmake.org/cmake/help/latest/variable/BUILD_SHARED_LIBS.html#variable:BUILD_SHARED_LIBS>`_ variable can be used to control the default behavior of `add_library() <https://cmake.org/cmake/help/latest/command/add_library.html#command:add_library>`_, and allow control over how libraries without an explicit type (``STATIC``, ``SHARED``, ``MODULE`` or ``OBJECT``) are built.
 
-To accomplish this we need to add BUILD_SHARED_LIBS to the top-level ``CMakeLists.txt``. We use the option() command as it allows users to optionally select if the value should be ``ON`` or ``OFF``.
+To accomplish this we need to add `BUILD_SHARED_LIBS <https://cmake.org/cmake/help/latest/variable/BUILD_SHARED_LIBS.html#variable:BUILD_SHARED_LIBS>`_ to the top-level ``CMakeLists.txt``. We use the `option() <https://cmake.org/cmake/help/latest/command/option.html#command:option>`_ command as it allows users to optionally select if the value should be ``ON`` or ``OFF``.
 
 Next we are going to refactor ``MathFunctions`` to become a real library that encapsulates using ``mysqrt`` or ``sqrt``, instead of requiring the calling code to do this logic. This will also mean that ``USE_MYMATH`` will not control building ``MathFunctions``, but instead will control the behavior of this library.
 
@@ -171,7 +171,7 @@ Finally, update ``MathFunctions/MathFunctions.h`` to use dll export defines:
       double DECLSPEC sqrt(double x);
    }
 
-At this point, if you build everything, you may notice that linking fails as we are combining a static library without position independent code with a library that has position independent code. The solution to this is to explicitly set the POSITION_INDEPENDENT_CODE target property of SqrtLibrary to be ``True`` no matter the build type.
+At this point, if you build everything, you may notice that linking fails as we are combining a static library without position independent code with a library that has position independent code. The solution to this is to explicitly set the `POSITION_INDEPENDENT_CODE <https://cmake.org/cmake/help/latest/prop_tgt/POSITION_INDEPENDENT_CODE.html#prop_tgt:POSITION_INDEPENDENT_CODE>`_ target property of SqrtLibrary to be ``True`` no matter the build type.
 
 *MathFunctions/CMakeLists.txt*
 
