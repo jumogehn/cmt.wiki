@@ -23,7 +23,7 @@ If the platform has ``log`` and ``exp`` then we will use them to compute the squ
      endif()
    endif()
 
-If available, use target_compile_definitions() to specify ``HAVE_LOG`` and ``HAVE_EXP`` as ``PRIVATE`` compile definitions.
+If available, use `target_compile_definitions() <https://cmake.org/cmake/help/latest/command/target_compile_definitions.html#command:target_compile_definitions>`_ to specify ``HAVE_LOG`` and ``HAVE_EXP`` as ``PRIVATE`` compile definitions.
 
 *MathFunctions/CMakeLists.txt*
 
