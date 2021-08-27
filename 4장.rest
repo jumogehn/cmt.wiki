@@ -37,7 +37,7 @@ Then run the install step by using the ``install`` option of the cmake command (
 
    cmake --install .
 
-The CMake variable CMAKE_INSTALL_PREFIX is used to determine the root of where the files will be installed. If using the ``cmake --install`` command, the installation prefix can be overridden via the ``--prefix`` argument. For example:
+The CMake variable `CMAKE_INSTALL_PREFIX <https://cmake.org/cmake/help/latest/variable/CMAKE_INSTALL_PREFIX.html#variable:CMAKE_INSTALL_PREFIX>`_ is used to determine the root of where the files will be installed. If using the ``cmake --install`` command, the installation prefix can be overridden via the ``--prefix`` argument. For example:
 ::
 
    cmake --install . --prefix "/home/myuser/installdir"
@@ -84,7 +84,7 @@ Next let's test our application. At the end of the top-level ``CMakeLists.txt`` 
 
 The first test simply verifies that the application runs, does not segfault or otherwise crash, and has a zero return value. This is the basic form of a CTest test.
 
-The next test makes use of the PASS_REGULAR_EXPRESSION test property to verify that the output of the test contains certain strings. In this case, verifying that the usage message is printed when an incorrect number of arguments are provided.
+The next test makes use of the `PASS_REGULAR_EXPRESSION <https://cmake.org/cmake/help/latest/prop_test/PASS_REGULAR_EXPRESSION.html#prop_test:PASS_REGULAR_EXPRESSION>`_ test property to verify that the output of the test contains certain strings. In this case, verifying that the usage message is printed when an incorrect number of arguments are provided.
 
 Lastly, we have a function called ``do_test`` that runs the application and verifies that the computed square root is correct for given input. For each invocation of ``do_test``, another test is added to the project with a name, input, and expected results based on the passed arguments.
 
