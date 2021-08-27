@@ -17,6 +17,14 @@ The most basic project is an executable built from source code files. For simple
 
 Note that this example uses lower case commands in the ``CMakeLists.txt`` file. Upper, lower, and mixed case commands are supported by CMake. The source code for ``tutorial.cxx`` is provided in the ``Step1`` directory and can be used to compute the square root of a number.
 
+::
+
+   Step1 디렉토리는 CMake 의 github 저장소의 ``CMake/Help/guide/tutorial`` 디렉토리에서 찾을 수 있다.
+   CMakeLists.txt 를 가만 보자. 이 파일은 POSIX OS 상에서의 Makefile 과 비슷해보인다. 그 파일 내에 있는 cmake_minimum_required(), project(), add_executable() 
+   들은 cmake 의 명령들이다. 이들의 상세한 설명서는 https://cmake.org/cmake/help/latest/manual/cmake-commands.7.html 에 있다.
+
+
+
 Adding a Version Number and Configured Header File
 --------------------------------------------------
 
