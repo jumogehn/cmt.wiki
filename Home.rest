@@ -17,11 +17,11 @@
 
 `1장 <https://github.com/Jeonghum/cmt/wiki/1%EC%9E%A5>`_ A Basic Starting Point
 
-`2장 <https://github.com/Jeonghum/cmt/wiki/2%EC%9E%A5>`_Adding a Library
+`2장 <https://github.com/Jeonghum/cmt/wiki/2%EC%9E%A5>`_ Adding a Library
 
 `3장 <https://github.com/Jeonghum/cmt/wiki/3%EC%9E%A5>`_ Adding Usage Requirements for a Library
 
-`4장 <https://github.com/Jeonghum/cmt/wiki/4%EC%9E%A5>`_Installing and Testing
+`4장 <https://github.com/Jeonghum/cmt/wiki/4%EC%9E%A5>`_ Installing and Testing
 
 `5장 <https://github.com/Jeonghum/cmt/wiki/5%EC%9E%A5>`_ Adding System Introspection
 
