@@ -57,8 +57,9 @@ First, modify the ``CMakeLists.txt`` file to use the `project() <https://cmake.o
    
    이 내용은 https://cmake.org/cmake/help/latest/command/project.html 에서 확인 할 수 있는 것이다.
    
-   이 변수들은 그러나 cmake 가 플랫폼의 빌드환경파일들을 생성하는 과정에서만 사용될 수 있다. (그런 것 같다. 나 역시
-   배우는 단계에서의 판단이다.) 우리 튜토라이얼과 같이 project() 명령을 실행하였다면 그렇다면 어떤 변수가 생성이 될까?
+   이 변수들은 그러나 cmake 가 플랫폼의 빌드파일들을 생성하는 과정에서만 사용되는 것으로 보인다. 주의 할 것은 이
+   변수들은 환경변수는 아니라는 것이다. 모두 대문자에 언더라인으로 구성되어 보기에는 비슷해 보이지만 환경변수는
+   아니다. 우리 튜토라이얼과 같이 project() 명령을 실행하였다면 그렇다면 어떤 변수가 생성이 될까?
    
    PROJECT_NAME  은 Tutorial
    CMAKE_PROJECT_NAME  도 Tutorial
