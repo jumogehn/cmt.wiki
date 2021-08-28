@@ -176,6 +176,11 @@ We will need to explicitly state in the CMake code that it should use the correc
    set(CMAKE_CXX_STANDARD 11)
    set(CMAKE_CXX_STANDARD_REQUIRED True)
 
+::
+
+   C++의 표준을 지정하는 부분은 반드시 적용하는 것이 필요하다. 특히 크로스 플래폼에서 컴파일되어야 하는 프로젝트라면 더더욱..
+   다양한 컴파일러들이 기본적으로 취하는 C++ 표준이 무엇인지 일일이 알기 어렵다. 그리고 C++ 소소코드는 11 전과 후로 상전벽해
+   와 같은 큰 변화를 격었다. 대상 표준을 명시해야 여러 개발자간 여러 컴파일러간 오해 없는 개발을 할 수 있을 것이다.
 
 Build and Test
 --------------
