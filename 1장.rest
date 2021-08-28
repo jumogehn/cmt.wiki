@@ -23,6 +23,7 @@ Note that this example uses lower case commands in the ``CMakeLists.txt`` file. 
    Makefile 과 비슷해보인다. 그 파일 내에 있는 cmake_minimum_required(), project(), add_executable() 들은
    cmake 의 명령들이다. 이들의 상세한 설명서는 https://cmake.org/cmake/help/latest/manual/cmake-commands.7.html
    에 있다. 이 곳을 C++ 표준 라이브러리의 래퍼런스 책 참고하듯이 필요할 때마다 참고 할 수 있어야 할 것이다.
+   cmake 명령어 외에 변수들 등 전체 cmake 의 메뉴얼은 이곳이다. https://cmake.org/cmake/help/latest/index.html
 
 Adding a Version Number and Configured Header File
 --------------------------------------------------
