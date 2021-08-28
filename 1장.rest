@@ -29,7 +29,7 @@ Adding a Version Number and Configured Header File
 
 The first feature we will add is to provide our executable and project with a version number. While we could do this exclusively in the source code, using ``CMakeLists.txt`` provides more flexibility.
 
-First, modify the ``CMakeLists.txt`` file to use the project() command to set the project name and version number.
+First, modify the ``CMakeLists.txt`` file to use the `project() <https://cmake.org/cmake/help/latest/command/project.html#command:project>`_ command to set the project name and version number.
 
 *CMakeLists.txt*
 
