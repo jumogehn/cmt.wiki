@@ -27,7 +27,7 @@
 공식 저장소에서는 1장의 샘플코드는 다음처럼 확인한다.
 ::
 
-   $ cd Chapter1
+   $ cd Step1
 
 `1장 A Basic Starting Point <https://github.com/Jeonghum/cmt/wiki/1%EC%9E%A5>`_
 
