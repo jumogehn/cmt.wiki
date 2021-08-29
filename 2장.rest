@@ -117,7 +117,8 @@ Since the source code now requires ``USE_MYMATH`` we can add it to ``TutorialCon
 
    #cmakedefine USE_MYMATH
 
-TutorialConfig.h.in 의 위 문장은 `configure_file() <https://cmake.org/cmake/help/latest/command/configure_file.html?highlight=cmakedefine>`_ 에 의해 TutorialConfig.h 에서 다음과 같이 변환된다.
+TutorialConfig.h.in 의 위 문장은 `configure_file() <https://cmake.org/cmake/help/latest/command/configure_file.html?highlight=cmakedefine>`_ 에 의해 
+변환되어 다음과 같이 TutorialConfig.h 에 남겨진다.
 
 *TutorialConfig.h (USE_MYMATH 가 ON 일 때)*
 
