@@ -172,7 +172,7 @@ We will need to explicitly state in the CMake code that it should use the correc
 
 *CMakeLists.txt*
 
-.. code-block:: c++
+.. code-block:: cmake
 
    cmake_minimum_required(VERSION 3.10)
    
