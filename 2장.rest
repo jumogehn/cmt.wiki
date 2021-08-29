@@ -55,11 +55,7 @@ Now let us make the ``MathFunctions`` library optional. While for the tutorial t
 
 This option will be displayed in the `cmake-gui <https://cmake.org/cmake/help/latest/manual/cmake-gui.1.html#manual:cmake-gui(1)>`_ and `ccmake <https://cmake.org/cmake/help/latest/manual/ccmake.1.html#manual:ccmake(1)>`_ with a default value of ``ON`` that can be changed by the user. This setting will be stored in the cache so that the user does not need to set the value each time they run CMake on a build directory.
 
-이제 튜토라이얼은 라이브러리를 사용하거나 사용하지 않거나 하는 선택기능을 추가하고 있다. 이는 흔한 기능이고
-make 할 때 흔히 보아왔던 것이다. cmake 에서도 이와 같이 그것들을 할 수 있다는 것이다. make 에서는 흔히 매크로
-선언을 사용했었다. make 의 기술파일에서 조건에 따라 변수를 선언하고 그 변수의 값에 따라 C/C++ 소스코드에서
-#if defined() 와 같은 부분에서 선택한 값에 맞는 동작이 적용되게 하였었다. cmake 에서도 똑같다! 단, 버전넘버를
-넘겨줄 때 처럼 선택한 옵션 값을 넘겨줘야한다(configure_file())는 점이 특이한 점일까...
+이제 튜토라이얼은 라이브러리를 사용하거나 사용하지 않거나 하는 선택기능을 추가하고 있다. 이는 흔한 기능이고 make 할 때 흔히 보아왔던 것이다. cmake 에서도 이와 같이 그것들을 할 수 있다는 것이다. 단, 버전넘버를 넘겨줄 때 처럼 선택한 옵션 값을 넘겨줘야한다.(configure_file() 을 통해서...)
 
 The next change is to make building and linking the ``MathFunctions`` library conditional. To do this we change the end of the top-level ``CMakeLists.txt`` file to look like the following:
 
