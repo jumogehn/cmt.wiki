@@ -44,6 +44,10 @@ The CMake variable `CMAKE_INSTALL_PREFIX <https://cmake.org/cmake/help/latest/va
 
 Navigate to the install directory and verify that the installed Tutorial runs.
 
+인스톨 기능에 대해서는 많은 설명이 필요치는 않다. Posix OS 에서 make 로 install을 해본 경험이 다들 있을 것이기 때문이다. 생소한 것은 비주얼스튜디오에서 설치를 하는 것이다. 위에서 설명하였지만 INSTALL 이라는 이름의 프로젝트를 컴파일하면 그 과정에서 바이너리(그리고 헤더파일 등등)의 설치가 진행이 된다.
+
+본 장의 중요한 부분은 ``ctest`` 를 설명하는 아래 내용이다. 지금까지는 ``cmake`` 에 대해서만 설명하였었다. 앞으로는 ``cpack`` 에 대한 설명도 등장한다. 이는 인스톨러 부분에서 다룬다. 이 모든 좋은 툴이 모두 자유/오픈소스인 것이 너무나 감사하다.
+
 Testing Support
 ---------------
 
@@ -81,6 +85,7 @@ Next let's test our application. At the end of the top-level ``CMakeLists.txt`` 
    do_test(Tutorial -25 "-25 is [-nan|nan|0]")
    do_test(Tutorial 0.0001 "0.0001 is 0.01")
 
+최 상단의 cmake 파일의 맨 끝에 위 내용을 추가하면 된다. 우선 `enable_testing() <https://cmake.org/cmake/help/latest/command/enable_testing.html?highlight=enable_testing>`_ 을 불러서 ctest를 사용할 수 있게 한다.
 
 The first test simply verifies that the application runs, does not segfault or otherwise crash, and has a zero return value. This is the basic form of a CTest test.
 
