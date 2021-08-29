@@ -34,14 +34,12 @@ To make use of the new library we will add an `add_subdirectory() <https://cmake
                           "${PROJECT_SOURCE_DIR}/MathFunctions"
                           )
 
-::
-
-   add_library()를 사용해 프로젝트에 MathFunctions 라는 라이브러리를 추가한다. 이 때 이 라이브러리의 소스코드
-   들도 일일이 추가한다. add_subdirectory() 는 하위 디렉토리도 cmake 해야 함을 명시한다. add_executable()은
-   이 프로젝트에서 실행파일 Tutorial 을 생성함을 명시한다. 역시 이 바이너리를 만드는데 사용되는 소스코드를 일일이
-   추가한다. target_link_libraries() 는 실행파일 Tutorial 을 링크시 참조하는 라이브러리들을 명시한다. 위에서는
-   MathFunctions 라는 라이브러리를 링크한다고 명시하였다. target_include_directories() 는 말그대로 실행파일
-   Tutorial 을 컴파일할 때 인크루드할 헤더파일들의 경로를 명시한다.
+add_library()를 사용해 프로젝트에 MathFunctions 라는 라이브러리를 추가한다. 이 때 이 라이브러리의 소스코드
+들도 일일이 추가한다. add_subdirectory() 는 하위 디렉토리도 cmake 해야 함을 명시한다. add_executable()은
+이 프로젝트에서 실행파일 Tutorial 을 생성함을 명시한다. 역시 이 바이너리를 만드는데 사용되는 소스코드를 일일이
+추가한다. target_link_libraries() 는 실행파일 Tutorial 을 링크시 참조하는 라이브러리들을 명시한다. 위에서는
+MathFunctions 라는 라이브러리를 링크한다고 명시하였다. target_include_directories() 는 말그대로 실행파일
+Tutorial 을 컴파일할 때 인크루드할 헤더파일들의 경로를 명시한다.
 
 Now let us make the ``MathFunctions`` library optional. While for the tutorial there really isn't any need to do so, for larger projects this is a common occurrence. The first step is to add an option to the top-level ``CMakeLists.txt`` file.
 
@@ -56,14 +54,12 @@ Now let us make the ``MathFunctions`` library optional. While for the tutorial t
    configure_file(TutorialConfig.h.in TutorialConfig.h)
 
 This option will be displayed in the `cmake-gui <https://cmake.org/cmake/help/latest/manual/cmake-gui.1.html#manual:cmake-gui(1)>`_ and `ccmake <https://cmake.org/cmake/help/latest/manual/ccmake.1.html#manual:ccmake(1)>`_ with a default value of ``ON`` that can be changed by the user. This setting will be stored in the cache so that the user does not need to set the value each time they run CMake on a build directory.
-::
 
-   이제 튜토라이얼은 라이브러리를 사용하거나 사용하지 않거나 하는 선택기능을 추가하고 있다. 이는 흔한 기능이고
-   make 할 때 흔히 보아왔던 것이다. cmake 에서도 이와 같이 그것들을 할 수 있다는 것이다. make 에서는 흔히 매크로
-   선언을 사용했었다. make 의 기술파일에서 조건에 따라 변수를 선언하고 그 변수의 값에 따라 C/C++ 소스코드에서
-   #if defined() 와 같은 부분에서 선택한 값에 맞는 동작이 적용되게 하였었다. cmake 에서도 똑같다! 단, 버전넘버를
-   넘겨줄 때 처럼 선택한 옵션 값을 넘겨줘야한다(configure_file())는 점이 특이한 점일까...
-
+이제 튜토라이얼은 라이브러리를 사용하거나 사용하지 않거나 하는 선택기능을 추가하고 있다. 이는 흔한 기능이고
+make 할 때 흔히 보아왔던 것이다. cmake 에서도 이와 같이 그것들을 할 수 있다는 것이다. make 에서는 흔히 매크로
+선언을 사용했었다. make 의 기술파일에서 조건에 따라 변수를 선언하고 그 변수의 값에 따라 C/C++ 소스코드에서
+#if defined() 와 같은 부분에서 선택한 값에 맞는 동작이 적용되게 하였었다. cmake 에서도 똑같다! 단, 버전넘버를
+넘겨줄 때 처럼 선택한 옵션 값을 넘겨줘야한다(configure_file())는 점이 특이한 점일까...
 
 The next change is to make building and linking the ``MathFunctions`` library conditional. To do this we change the end of the top-level ``CMakeLists.txt`` file to look like the following:
 
