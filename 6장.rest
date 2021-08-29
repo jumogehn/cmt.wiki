@@ -1,7 +1,7 @@
 Step 6: Adding a Custom Command and Generated File
 ==================================================
 
-이 단계에서와 같이 컴파일 중에 만들어진 실행파일을 사용해서 새로운 코드를 생성하고 그 생성된 코드를 또 다시 컴파일에 사용하는 형식의 빌드환경은 개인마다 다르겠지만 나는 경험이 있다. 아래에서 처럼 log 함수와 같은 것을 실제 계산을 하고자 한다면 플로팅 포인트 연산이 들어가게 되는데 이는 임베디드 시스템이라면 따져볼 만한 작업이고 본 강좌에서처럼 플로팅포인트 계산을 수행하지 말고 미리 계산해 놓은 값을 테이블에서 찾아다 사용하는 형식으로 구성하는 것은 좋은 선택일 수 있을 것이다. 그런 면에서 이 단계의 튜토라이얼은 중요한 부분을 설명하고 있다고 본다.
+이 단계에서와 같이 컴파일 중에 만들어진 실행파일을 사용해서 새로운 코드를 생성하고 그 생성된 코드를 또 다시 컴파일에 사용하는 형식의 빌드환경은 개인마다 다르겠지만 나는 경험이 있다. 아래에서 처럼 log 함수와 같은 것을 실제 계산을 하고자 한다면 플로팅 포인트 연산이 들어가게 되는데 이는 임베디드 시스템이라면 따져볼 만한 작업이고 본 강좌에서처럼 플로팅포인트 계산을 수행하지 말고 미리 계산해 놓은 값을 테이블에서 찾아다 사용하는 형식으로 구성하는 것은 좋은 선택일 수 있을 것이다. 그런 면에서 이 단계의 튜토라이얼은 중요한 부분을 설명하고 있다고 본다. 하지만 cmake를 처음 공부하는 입장에서 본다면, 여기는 그냥 넘어가고 다음 과정을 먼저 본 뒤에 나중에 필요에 의해 다시 봐도 좋을 내용 일 수도 있다. 그냥 이런 내용을 설명하고 있으니 기억해 두었다가 다음에 필요시 보아도 좋겠다.
 
 Suppose, for the purpose of this tutorial, we decide that we never want to use the platform ``log`` and ``exp`` functions and instead would like to generate a table of precomputed values to use in the ``mysqrt`` function. In this section, we will create the table as part of the build process, and then compile that table into our application.
 
