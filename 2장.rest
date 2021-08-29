@@ -117,6 +117,20 @@ Since the source code now requires ``USE_MYMATH`` we can add it to ``TutorialCon
 
    #cmakedefine USE_MYMATH
 
+TutorialConfig.h.in 의 위 문장은 `configure_file() <https://cmake.org/cmake/help/latest/command/configure_file.html?highlight=cmakedefine>`_ 에 의해 TutorialConfig.h 에서 다음과 같이 변환된다.
+
+*TutorialConfig.h (USE_MYMATH ON)*
+
+.. code-block:: c++
+
+   #define USE_MYMATH
+
+*TutorialConfig.h (USE_MYMATH OFF)*
+
+.. code-block:: c++
+
+   /* #undef USE_MYMATH*/
+
 Exercise: Why is it important that we configure ``TutorialConfig.h.in`` after the option for ``USE_MYMATH``? What would happen if we inverted the two?
 
 Run the `cmake <https://cmake.org/cmake/help/latest/manual/cmake.1.html#manual:cmake(1)>`_ executable or the `cmake-gui <https://cmake.org/cmake/help/latest/manual/cmake-gui.1.html#manual:cmake-gui(1)>`_ to configure the project and then build it with your chosen build tool. Then run the built Tutorial executable.
