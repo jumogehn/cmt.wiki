@@ -50,3 +50,5 @@ Remember, for multi-config generators (e.g. Visual Studio), the configuration ty
 Or, from an IDE, build the ``Experimental`` target.
 
 The `ctest <https://cmake.org/cmake/help/latest/manual/ctest.1.html#manual:ctest(1)>`_ executable will build and test the project and submit the results to Kitware's public dashboard: https://my.cdash.org/index.php?project=CMakeTutorial.
+
+Kitware 의 오픈소스 개발 툴 중에 `CDash <https://www.cdash.org/>`_ 라는 것이 있다. 이는 설치형 프로그램으로 서버로 동작하면서 클라이언트 (CDash client) 의 시험 결과 보고를 받아서 사용자가 접속하면 그 결과를 비주얼하게 보여주는 그런 프로그램이다. 주로 나이틀리 빌드의 결과를 표시하는 용도로 사용된다. 위 튜토라이얼은 이 CDash 서버로 데일리 빌드(나이틀리 빌드)의 결과를 보고할 수 있는 기능을 cmake 파일에서 어떻게 구성하는지를 설명한 것이다. CDash 서버는 Kitware 에서 운용하는 것도 있지만 그 서버 프로그램을 각자의 PC에 설치해서 사용할 수도 있다. 예를 들면 redmine 과 같이 말이다. 그러니 회사의 소프트웨어 개발에 CDash 를 적용하면 나이틀리 빌드 결과를 언제나 확인 할 수 있게 되는 것이다. Jenkins 라는 도구와 함께 사용하면 작은 회사에서도 CI를 간단히 구현할 수 있지 않을까 생각한다.
