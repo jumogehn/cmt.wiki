@@ -13,7 +13,7 @@ Usage requirements allow for far better control over a library or executable's l
 
 ``Usage Requirements`` 라는 것은 이전에 없던 것이다. 그러니까 내가 cmake를 처음 살펴봤던 몇 년 전엔 없던 것이다. 이 튜토라이얼에서도 3장에 해당하는 이 부분은 전에는 없었다. 그래서 여기서도 modern CMake approach 라고 부르고 있다. ``Usage Requirements`` 라는 개념 자체를 이해하기는 그런데 쉽지 않은 것 같다. 여기서도 이렇게 설명은 하지만 cmake 에 새로 등장한 이 기능은 그러나 알아야 할 양이 꽤 되는 것처럼 보인다. 여기서는 간단하게 include directory 를 설정하는 부분에 한정해서 간단하게만 언급하고 있다. 하지만 이 튜토라이얼에서도 이미 조금씩 사용되고 있던 부분이다. ``PUBLIC`` 이라고 되어있는 것을 보았을 것이다. 이것들이 다 ``Usage Requirements`` 라는 새로운 기능에 따라 새롭게 등장한 것이다.
 
-Usage Requirements 라는 용어가 무슨 뜻일지 애매했다. 번역은 어떻게 할 수 있을까... 의약품의 주의사항을 보면 ``용법`` 이라는 것이 있다. Usage Requirements 는 용법과 같이 이해하고 번역하면 될까... 싶다. 그렇다면 3장 제목의 한글 번역은 아마도 ``라이브러리에 용법 추가하기`` 가 될 수 있을까...
+Usage Requirements 라는 용어가 무슨 뜻일지 애매했다. 번역은 어떻게 할 수 있을까... 의약품의 주의사항을 보면 ``용법`` 이라는 것이 있다. Usage Requirements 는 용법과 같이 이해하고 번역하면 될까... 싶다. 그렇다면 3장 제목의 한글 번역은 아마도 ``라이브러리의 용법 추가하기`` 가 될 수 있을까...
 
 Let's refactor our code from `Adding a Library <https://github.com/Jeonghum/cmt/wiki/2%EC%9E%A5>`_ to use the modern CMake approach of usage requirements. We first state that anybody linking to ``MathFunctions`` needs to include the current source directory, while ``MathFunctions`` itself doesn't. So this can become an ``INTERFACE`` usage requirement.
 
@@ -50,7 +50,7 @@ And here:
                            "${PROJECT_BINARY_DIR}"
                            )
 
-이렇게 말이다. 전통적인 make 에 익숙한 나로써는 아직 이렇게 하는 것의 장점을 명확히는 모르겠다. 단, MathFunctions 의 cmake 파일을 보면 이 라이브러리의 경로는 INTERFACE 이므로 자신 라이브러리를 빌드할 때는 경로가 g++ 혹은 gcc 혹은 비주얼스튜디오에서 별도로 추가되지 않을 것이나 이 라이브러리를 사용하는 외부의 바이너리나 라이브러리가 컴파일 될 때는 이 경로가 추가되겠구나 라는 점은 짐작할 수 있을 것 같다.
+이렇게 말이다. 전통적인 make 에 익숙한 나로써는 아직 이렇게 하는 것의 장점을 명확히는 모르겠다. 단, MathFunctions 의 cmake 파일을 보면 이 라이브러리의 경로는 INTERFACE 이므로 자신 라이브러리를 빌드할 때는 경로가 g++ 혹은 gcc 혹은 비주얼스튜디오에서 별도로 추가되지 않을 것이나 이 라이브러리를 사용하는 외부의 바이너리나 라이브러리가 컴파일 될 때는 이 경로가 추가되겠구나 라는 것은 이해 할 수 있을 것 같다.
 
 `CMake 의 메뉴얼 문서 <https://cmake.org/cmake/help/latest/manual/cmake-buildsystem.7.html?highlight=usage%20requirement#build-specification-and-usage-requirements>`_ 를 보면 용법 즉, Usage Requirements 에 대해 상세한 설명을 하고 있다. 이 부분은 아마 최신 cmake를 사용하면서 계속 만나게 될 내용일 것으로 생각한다.
 
