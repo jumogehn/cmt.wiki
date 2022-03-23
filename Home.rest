@@ -52,3 +52,6 @@
 `11장 Adding Export Configuration <https://github.com/Jeonghum/cmt/wiki/11%EC%9E%A5>`_
 
 `12장 Packaging Debug and Release <https://github.com/Jeonghum/cmt/wiki/12%EC%9E%A5>`_
+
+참조사이트
+https://modoocode.com/332
