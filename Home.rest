@@ -8,9 +8,9 @@
 하지만 이 저장소는 CMake의 최신 버전과 함께 업데이트가 이루어질 것이다. 아래의 프로젝트는 깃허브에 내가 등록한 것으로 cmake 튜토라이얼을 공부한 것을 올려둔다. 현재시점이 2021년 8월이다. 아래의 내용은 이 시점의 튜토라이얼 상태로만 작성이 되었다. 현재시점에는 문제 없지만 앞으로는 outdate 가 될 것이다.
 ::
 
-   $ git clone git://github.com/Jeonghum/cmt.git
+   $ git clone git://github.com/jumogehn/cmt.git
    $ cd cmt
-   $ git fetch -u git://github.com/Jeonghum/cmt.git +refs/heads/*:refs/heads/*
+   $ git fetch -u git://github.com/jumogehn/cmt.git +refs/heads/*:refs/heads/*
 
 내 저장소에는 많은 브랜치를 가지고 있는데 n으로 시작하는 브랜치들이 2021년 8월 현재의 각 챕터들을 나타낸다. n1은 1장, n2는 2장 이런 식이다. 혹시 향 후 또 업데이트 된 튜토라이얼을 공부하고 나면 브랜치들 이름이 nn... 으로 새로 추가될지 모르겠다.
 ::
@@ -29,29 +29,29 @@
 
    $ cd Step1
 
-`1장 A Basic Starting Point <https://github.com/Jeonghum/cmt/wiki/1%EC%9E%A5>`_
+`1장 A Basic Starting Point <https://github.com/jumogehn/cmt/wiki/1%EC%9E%A5>`_
 
-`2장 Adding a Library <https://github.com/Jeonghum/cmt/wiki/2%EC%9E%A5>`_
+`2장 Adding a Library <https://github.com/jumogehn/cmt/wiki/2%EC%9E%A5>`_
 
-`3장 Adding Usage Requirements for a Library <https://github.com/Jeonghum/cmt/wiki/3%EC%9E%A5>`_
+`3장 Adding Usage Requirements for a Library <https://github.com/jumogehn/cmt/wiki/3%EC%9E%A5>`_
 
-`4장 Installing and Testing <https://github.com/Jeonghum/cmt/wiki/4%EC%9E%A5>`_
+`4장 Installing and Testing <https://github.com/jumogehn/cmt/wiki/4%EC%9E%A5>`_
 
-`5장 Adding System Introspection <https://github.com/Jeonghum/cmt/wiki/5%EC%9E%A5>`_
+`5장 Adding System Introspection <https://github.com/jumogehn/cmt/wiki/5%EC%9E%A5>`_
 
-`6장 Adding a Custom Command and Generated File <https://github.com/Jeonghum/cmt/wiki/6%EC%9E%A5>`_
+`6장 Adding a Custom Command and Generated File <https://github.com/jumogehn/cmt/wiki/6%EC%9E%A5>`_
 
-`7장 Packaging an Installer <https://github.com/Jeonghum/cmt/wiki/7%EC%9E%A5>`_
+`7장 Packaging an Installer <https://github.com/jumogehn/cmt/wiki/7%EC%9E%A5>`_
 
-`8장 Adding Support for a Testing Dashboard <https://github.com/Jeonghum/cmt/wiki/8%EC%9E%A5>`_
+`8장 Adding Support for a Testing Dashboard <https://github.com/jumogehn/cmt/wiki/8%EC%9E%A5>`_
 
-`9장 Selecting Static or Shared Libraries <https://github.com/Jeonghum/cmt/wiki/9%EC%9E%A5>`_
+`9장 Selecting Static or Shared Libraries <https://github.com/jumogehn/cmt/wiki/9%EC%9E%A5>`_
 
-`10장 Adding Generator Expressions <https://github.com/Jeonghum/cmt/wiki/10%EC%9E%A5>`_
+`10장 Adding Generator Expressions <https://github.com/jumogehn/cmt/wiki/10%EC%9E%A5>`_
 
-`11장 Adding Export Configuration <https://github.com/Jeonghum/cmt/wiki/11%EC%9E%A5>`_
+`11장 Adding Export Configuration <https://github.com/jumogehn/cmt/wiki/11%EC%9E%A5>`_
 
-`12장 Packaging Debug and Release <https://github.com/Jeonghum/cmt/wiki/12%EC%9E%A5>`_
+`12장 Packaging Debug and Release <https://github.com/jumogehn/cmt/wiki/12%EC%9E%A5>`_
 
 
 참조사이트
